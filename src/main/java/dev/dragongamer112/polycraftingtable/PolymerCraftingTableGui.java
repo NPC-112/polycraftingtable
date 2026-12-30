@@ -142,7 +142,7 @@ final class PolymerCraftingTableGui extends SimpleGui {
 
         for (int inputIndex = 0; inputIndex < INPUT_SLOTS.length; inputIndex++) {
             int index = inputIndex;
-            this.setSlot(INPUT_SLOTS[index], new Slot(this.input, index, 0, 0));
+            this.setSlot(INPUT_SLOTS[index], new Slot(this.input, index, 0, 0, Slot.Section.INPUT));
         }
 
         this.updateResult();
