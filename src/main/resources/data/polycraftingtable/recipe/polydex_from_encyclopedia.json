@@ -11,11 +11,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "fabric:type": "fabric:components",
-      "base": "booklet:guidebook",
-      "components": {
-        "booklet:page": "booklet:index"
-      }
+      "fabric:type": "polycraftingtable:encyclopedia"
     }
   ],
   "result": {

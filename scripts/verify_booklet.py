@@ -29,11 +29,16 @@ for name in ("polymer_crafting_table", "polydex_from_vanilla_table"):
     check("fabric:load_conditions" not in value, f"{name} is available with or without Booklet")
 
 encyclopedia = json.loads((DATA / "recipe/polydex_from_encyclopedia.json").read_text())
-check(encyclopedia["ingredients"] == [{
-    "fabric:type": "fabric:components",
-    "base": "booklet:guidebook",
-    "components": {"booklet:page": "booklet:index"},
-}], "only the main Encyclopedia converts into a Polydex")
+check(encyclopedia["ingredients"] == [{"fabric:type": "polycraftingtable:encyclopedia"}],
+      "the Encyclopedia recipe uses the server-side ingredient")
+java = ROOT / "src/main/java/dev/dragongamer112/polycraftingtable"
+ingredient = (java / "EncyclopediaIngredient.java").read_text()
+check('"booklet", "index"' in ingredient and "StreamCodec.unit(INSTANCE)" in ingredient,
+      "only the main Encyclopedia matches, without sending its page to clients")
+check("CustomIngredientSerializer.register(EncyclopediaIngredient.SERIALIZER)"
+      in (java / "PolyCraftingTableMod.java").read_text(), "the ingredient is registered")
+check(not any("fabric:components" in path.read_text() for path in (DATA / "recipe").glob("*.json")),
+      "no recipe sends component conditions to clients")
 
 pages = DATA / "booklet/pages/en_us"
 names = {path.stem for path in pages.glob("*.txt")}
