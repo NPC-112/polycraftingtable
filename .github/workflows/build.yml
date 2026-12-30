@@ -4,6 +4,9 @@ on:
   # README and other documentation-only edits do not need a mod build.
   # Keep code, resources, tests, build inputs, CI checks, and workflow edits covered.
   push:
+    # Changes are built on their branch first; merging them into main does not rebuild.
+    branches-ignore:
+      - main
     paths:
       - 'src/**'
       - 'build.gradle'

@@ -91,7 +91,7 @@ Other mods' independent machines that bypass vanilla lookups are not guaranteed 
 
 ## Build
 
-GitHub Actions builds the mod on pushes and pull requests. Download the JAR from the `polymer-crafting-table` artifact in a workflow run.
+GitHub Actions builds the mod on branch pushes and pull requests, not on pushes to `main`. It can also be run manually. Download the JAR from the `polymer-crafting-table` artifact in a workflow run.
 
 The build also runs configuration/policy unit checks and verifies hook contracts against the pinned Minecraft
 bytecode. Reports are in `crafting-policy-test-reports`. These checks do not boot Minecraft or apply Fabric
