@@ -99,8 +99,8 @@ mixins in a running game, and no Fabric GameTests are included.
 
 ## Requirements
 
-- Minecraft 26.3
-- Fabric Loader 0.19.5 or newer
+- Minecraft 26.4.1
+- Fabric Loader 0.20.1 or newer
 - Fabric API
 - Polymer Core and Resource Pack
 - Polymer Blocks (bundled with this mod)
