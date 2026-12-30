@@ -1,12 +1,14 @@
 ### Section: PageInfo
 title=Polymer Crafting Table Guide
-description=Short guide to the Polydex, crafting table and Encyclopedia.
+description=Crafting, recipes and more.
 category=booklet:main_page
 icon=polycraftingtable:polymer_crafting_table
 book_color=#2f8f87
 ### EndSection: PageInfo
-These three items turn into each other, one at a time, in a crafting grid.
+A crafting station that keeps your recipes close at hand.
 
-- <pagelink 'polycraftingtable:polydex'>Polydex</>
-- <pagelink 'polycraftingtable:polymer_crafting_table'>Polymer Crafting Table</>
-- <pagelink 'polycraftingtable:encyclopedia'>The Encyclopedia</>
+The Polymer Crafting Table handles everyday crafting, plus recipes a normal crafting table may not allow. The Polydex helps you look up how things are made, and the table can use what you have looked at to fill in recipes for you.
+
+The three items below turn into each other, one at a time, in a crafting grid. Pick one to learn more.
+
+### Category Entries: polycraftingtable:guide_items

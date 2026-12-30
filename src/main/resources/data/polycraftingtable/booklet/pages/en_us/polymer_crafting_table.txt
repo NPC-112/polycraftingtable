@@ -1,9 +1,28 @@
 ### Section: PageInfo
 title=Polymer Crafting Table
+description=A crafting table with extra help.
 icon=polycraftingtable:polymer_crafting_table
+order=2
+category=polycraftingtable:guide_items, polycraftingtable:header_polymer_crafting_table
 ### EndSection: PageInfo
-Place it to craft, including recipes the normal crafting table blocks.
+### Category Entries: polycraftingtable:header_polymer_crafting_table
 
-Put it in a crafting grid to get the Encyclopedia.
+Place it and right-click to craft, including recipes the normal crafting table may not allow. Sneak and right-click with an empty hand to browse recipes instead.
+
+**Recent recipes**
+Items you recently viewed in the Polydex appear along the bottom row.
+
+- Click one to fill in its recipe. Click again to load more, or to try another way of making it.
+- Shift-click one to load as much as you can.
+- Right-click one to see it in the Polydex.
+
+**Handy buttons**
+- Open the Polydex from the top row.
+- Turn on instant crafting to craft a recent item with a single click.
+- Use the bucket to clear the crafting grid back into your inventory.
+
+Shift-click the result to craft everything you have loaded.
+
+Put the table in a crafting grid to get the Encyclopedia.
 
 <pagelink 'polycraftingtable:guide'>Back to the guide</>

@@ -47,4 +47,12 @@ check("category=booklet:main_page" in (pages / "guide.txt").read_text(),
       "the guide is listed in the Encyclopedia")
 for path in pages.glob("*.txt"):
     links = re.findall(r"<pagelink 'polycraftingtable:([a-z_]+)'>", path.read_text())
-    check(links and set(links) <= names, f"{path.name} links only to existing pages")
+    check(set(links) <= names, f"{path.name} links only to existing pages")
+for name in names - {"guide"}:
+    text = (pages / f"{name}.txt").read_text()
+    check(f"### Category Entries: polycraftingtable:header_{name}" in text
+          and f"polycraftingtable:header_{name}" in text.split("### EndSection")[0]
+          and "polycraftingtable:guide_items" in text and "icon=" in text,
+          f"{name} is listed with its icon and shows it at the top")
+check("### Category Entries: polycraftingtable:guide_items" in (pages / "guide.txt").read_text(),
+      "the guide lists the item pages with icons")
