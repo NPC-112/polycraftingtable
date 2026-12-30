@@ -1,0 +1,9 @@
+### Section: PageInfo
+title=The Encyclopedia
+icon=booklet:guidebook
+### EndSection: PageInfo
+It lists the installed guides.
+
+Put it in a crafting grid to get a Polydex.
+
+<pagelink 'polycraftingtable:guide'>Back to the guide</>

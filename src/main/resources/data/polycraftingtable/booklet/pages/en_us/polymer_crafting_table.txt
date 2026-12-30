@@ -1,0 +1,9 @@
+### Section: PageInfo
+title=Polymer Crafting Table
+icon=polycraftingtable:polymer_crafting_table
+### EndSection: PageInfo
+Place it to craft, including recipes the normal crafting table blocks.
+
+Put it in a crafting grid to get the Encyclopedia.
+
+<pagelink 'polycraftingtable:guide'>Back to the guide</>

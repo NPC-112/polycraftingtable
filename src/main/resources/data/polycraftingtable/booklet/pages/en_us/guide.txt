@@ -1,0 +1,12 @@
+### Section: PageInfo
+title=Polymer Crafting Table Guide
+description=Short guide to the Polydex, crafting table and Encyclopedia.
+category=booklet:main_page
+icon=polycraftingtable:polymer_crafting_table
+book_color=#2f8f87
+### EndSection: PageInfo
+These three items turn into each other, one at a time, in a crafting grid.
+
+- <pagelink 'polycraftingtable:polydex'>Polydex</>
+- <pagelink 'polycraftingtable:polymer_crafting_table'>Polymer Crafting Table</>
+- <pagelink 'polycraftingtable:encyclopedia'>The Encyclopedia</>

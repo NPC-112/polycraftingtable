@@ -59,6 +59,17 @@ class CraftingRestrictionPolicyTest {
     }
 
     @Test
+    void encyclopediaRotationRecipeIsAllowedUnlessExplicitlyRestricted() {
+        String id = "polycraftingtable:encyclopedia_from_polymer_table";
+        assertTrue(defaults.allows(id, "booklet:guidebook"));
+        assertTrue(defaults.allowsDisplay(id, List.of("booklet:guidebook")));
+        assertFalse(defaults.allows("pack:other_encyclopedia", "booklet:guidebook"));
+        var restricted = new CraftingRestrictionPolicy(List.of("minecraft:"), List.of(id));
+        assertFalse(restricted.allows(id, "booklet:guidebook"));
+        assertFalse(restricted.allowsDisplay(id, List.of("booklet:guidebook")));
+    }
+
+    @Test
     void emptyRulesRestrictEverythingAndDefensivelyCopyTheirInput() {
         assertFalse(new CraftingRestrictionPolicy(List.of(), List.of()).allows("pack:a", "minecraft:stick"));
         var exemptions = new ArrayList<>(List.of("minecraft:"));

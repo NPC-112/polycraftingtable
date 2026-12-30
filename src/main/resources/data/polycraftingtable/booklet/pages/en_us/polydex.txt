@@ -1,0 +1,9 @@
+### Section: PageInfo
+title=Polydex
+icon=polycraftingtable:polydex
+### EndSection: PageInfo
+Use it to look up recipes.
+
+Put it in a crafting grid to get a Polymer Crafting Table.
+
+<pagelink 'polycraftingtable:guide'>Back to the guide</>
