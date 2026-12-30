@@ -10,5 +10,3 @@ category=polycraftingtable:guide_items, polycraftingtable:header_encyclopedia
 A single book that gathers the installed guides, including this one. Right-click while holding it to start reading, then pick a guide from the list.
 
 Put it in a crafting grid to get a Polydex.
-
-<pagelink 'polycraftingtable:guide'>Back to the guide</>

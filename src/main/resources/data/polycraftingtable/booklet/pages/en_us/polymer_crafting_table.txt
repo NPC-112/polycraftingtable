@@ -24,5 +24,3 @@ Items you recently viewed in the Polydex appear along the bottom row.
 Shift-click the result to craft everything you have loaded.
 
 Put the table in a crafting grid to get the Encyclopedia.
-
-<pagelink 'polycraftingtable:guide'>Back to the guide</>

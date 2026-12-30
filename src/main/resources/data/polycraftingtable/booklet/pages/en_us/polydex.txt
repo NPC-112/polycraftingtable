@@ -13,5 +13,3 @@ A pocket recipe book. Use it to find out how an item is made and what it can be 
 - Right-click it in an inventory to open it without taking it out.
 
 Put it in a crafting grid to get a Polymer Crafting Table.
-
-<pagelink 'polycraftingtable:guide'>Back to the guide</>
