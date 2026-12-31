@@ -1,0 +1,15 @@
+### Section: PageInfo
+title=Polydex
+description=Look up recipes anywhere.
+icon=polycraftingtable:polydex
+order=1
+category=polycraftingtable:guide_items, polycraftingtable:header_polydex
+### EndSection: PageInfo
+### Category Entries: polycraftingtable:header_polydex
+
+A pocket recipe book. Use it to find out how an item is made and what it can be used for.
+
+- Right-click while holding it to open it.
+- Right-click it in an inventory to open it without taking it out.
+
+Put it in a crafting grid to get a Polymer Crafting Table.

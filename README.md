@@ -24,6 +24,21 @@ Once you have a Polydex, you can convert it to and from a Polymer Crafting Table
 
 The recipe is also unlocked in the vanilla recipe book once you have the required ingredients.
 
+## Booklet (optional)
+
+With [Booklet](https://github.com/Patbox/booklet) installed, the three items rotate:
+Polydex → Polymer Crafting Table → The Encyclopedia → Polydex.
+Without it, the Polydex and table convert into each other as described above.
+Only Booklet's main Encyclopedia converts into a Polydex; other guidebooks do not.
+The table → Encyclopedia recipe works in vanilla crafting unless
+`polycraftingtable:encyclopedia_from_polymer_table` is listed in `restrictedRecipeIds`.
+
+This mod's guide appears inside the Encyclopedia. The guide as its own book has no recipe:
+
+```Command
+/give @s booklet:guidebook[booklet:page="polycraftingtable:guide"]
+```
+
 ## Features
 
 - Craft standard crafting recipes, including shaped, shapeless, and supported special recipes.
@@ -105,3 +120,4 @@ mixins in a running game, and no Fabric GameTests are included.
 - Polymer Core and Resource Pack
 - Polymer Blocks (bundled with this mod)
 - Polydex
+- Booklet (optional)

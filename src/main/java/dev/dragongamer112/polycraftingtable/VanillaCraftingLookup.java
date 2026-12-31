@@ -26,8 +26,8 @@ public final class VanillaCraftingLookup {
         return RecipeSelection.firstAllowed(
                 recipes,
                 holder -> holder.value().matches(input, level),
-                holder -> !policy.explicitlyRestricts(holder.id().identifier().toString())
-                        && policy.allowsOutput(CraftingRestrictions.itemId(holder.value().assemble(input)))
+                holder -> policy.allows(holder.id().identifier().toString(),
+                        CraftingRestrictions.itemId(holder.value().assemble(input)))
         );
     }
 }

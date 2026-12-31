@@ -10,6 +10,13 @@ import java.util.regex.Pattern;
 public final class CraftingRestrictionPolicy {
     private static final Pattern NAMESPACE = Pattern.compile("[a-z0-9_.-]+");
     private static final Pattern ITEM_OR_RECIPE = Pattern.compile("[a-z0-9_.-]+:[a-z0-9/._-]+");
+    /**
+     * This mod's own recipes whose result belongs to another mod. They stay craftable in vanilla
+     * so the item rotation works, unless the exact recipe ID is explicitly restricted.
+     */
+    private static final Set<String> BUILT_IN_RECIPES = Set.of(
+            "polycraftingtable:encyclopedia_from_polymer_table"
+    );
     private final Set<String> namespaces;
     private final Set<String> items;
     private final Set<String> recipes;
@@ -58,14 +65,16 @@ public final class CraftingRestrictionPolicy {
     }
 
     public boolean allows(String recipeId, String outputItemId) {
-        return !this.explicitlyRestricts(recipeId) && this.allowsOutput(outputItemId);
+        return !this.explicitlyRestricts(recipeId)
+                && (BUILT_IN_RECIPES.contains(recipeId) || this.allowsOutput(outputItemId));
     }
 
     /** Unknown/empty or mixed displays must not expose a restricted variant. */
     public boolean allowsDisplay(String recipeId, Collection<String> outputItemIds) {
         return !this.explicitlyRestricts(recipeId)
                 && !outputItemIds.isEmpty()
-                && outputItemIds.stream().allMatch(this::allowsOutput);
+                && (BUILT_IN_RECIPES.contains(recipeId)
+                || outputItemIds.stream().allMatch(this::allowsOutput));
     }
 
     public List<String> unknownRules(Set<String> registeredItems, Set<String> craftingRecipes) {

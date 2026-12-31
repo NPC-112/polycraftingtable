@@ -1,0 +1,43 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "booklet"
+      ]
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "polycraftingtable:polydex_from_encyclopedia"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_encyclopedia": {
+      "conditions": {
+        "items": [
+          {
+            "items": "booklet:guidebook",
+            "components": {
+              "booklet:page": "booklet:index"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_encyclopedia"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "polycraftingtable:polydex_from_encyclopedia"
+    ]
+  }
+}
